@@ -28,10 +28,15 @@ This project currently uses:
 - Git
 - GitHub
 
+## destination
+- to get a cgpa
+
 ## How to Run 
 
 Open the project in VS Code.
 Open the terminal and run:
  ```bash
  python main.py
+
+
  
