@@ -35,3 +35,17 @@ Open the terminal and run:
  ```bash
  python main.py
  
+## 📁 Project Structure
+students-marks-analyser2/
+|
+|----- main.py - Main logic of the project
+|
+|
+|-----student_results.csv - student Data
+|
+|
+|----- .gitignore
+|
+|
+|----- README FILE
+|
