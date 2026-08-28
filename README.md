@@ -34,4 +34,6 @@ Open the project in VS Code.
 Open the terminal and run:
  ```bash
  python main.py
+
+ to find logic enter the file
  
