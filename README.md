@@ -20,6 +20,7 @@ This project currently uses:
 - Maths
 - English 
 - Computer
+- Science
 
 ## Technologies Used
 
@@ -27,6 +28,7 @@ This project currently uses:
 - CSV
 - Git
 - GitHub
+- idle
 
 ## How to Run 
 
