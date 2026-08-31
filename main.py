@@ -33,7 +33,7 @@ print(f"Average      :  {average:.2f}")
 print(f"Grade        :  {grade}")
 print(f"Result       :  {result}")
 
-file_name = "student_results.csv"
+file_name = "finalresults.csv"
 file_exists = os.path.exists(file_name)
 
 with open(file_name, "a", newline="") as file:
@@ -54,4 +54,4 @@ with open(file_name, "a", newline="") as file:
         grade,
         result
     ])
-print("\nResult has been saved to student_results.csv")
+print("\nResult has been saved to finalresults.csv")
