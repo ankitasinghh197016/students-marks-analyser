@@ -1,6 +1,6 @@
 # change
 
-I had been forked thid repository from ankita mam repository.And done changes in readme file.
+I had been forked this repository from ankita mam repository.And done changes in readme file.
 
 # Student Marks Analyser
 
