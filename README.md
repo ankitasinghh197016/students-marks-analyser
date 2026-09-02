@@ -1,3 +1,7 @@
+# change
+
+I had been forked thid repository from ankita mam repository.And done changes in readme file.
+
 # Student Marks Analyser
 
 A simple python project that calculates student marks, average, grade, and pass/fail status.
